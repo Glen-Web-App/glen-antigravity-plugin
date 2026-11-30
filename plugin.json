@@ -2,7 +2,7 @@
   "name": "glen",
   "displayName": "Glen",
   "description": "Shared team memory for coding agents: recall team decisions and past work with the glen CLI. Run `glen install --agent antigravity` to record every turn.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "logo": "logo.svg",
   "author": {
     "name": "Glen",

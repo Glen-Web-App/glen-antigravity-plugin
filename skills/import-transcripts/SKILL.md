@@ -27,6 +27,12 @@ machine that has the transcripts (after `glen login` if needed).
   `--wait` only if the user wants it in the foreground.
 - **Check progress:** `glen import --status` says running, finished, or
   stopped, with counts. glen does not tell you when it finishes.
+- **After the upload:** a finished import is uploaded, not yet remembered.
+  glen still turns each conversation into memories, which can take hours
+  after a big import. Until then, answers from `glen search` can miss what is
+  in those conversations. Tell the user this. To see which of their
+  conversations are still saving, run `glen status`: its `saving:` line
+  counts them and lists the latest ones.
 - **Resume or retry:** re-run the same command. Turns already imported are
   skipped.
 
